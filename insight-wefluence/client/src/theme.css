@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #eef4f0;
+  --surface: #ffffff;
+  --surface-2: #e3ede6;
+  --text: #12211a;
+  --dim: #5c7266;
+  --border: #d3e0d7;
+  --accent: #059669;
+  --accent-strong: #047857;
+  --on-accent: #ffffff;
+  --amber: #b45309;
+  --amber-bg: #fef3c7;
+  --red: #b91c1c;
+  --red-bg: #fee2e2;
+  --green-bg: #d1fae5;
+  --hero-bg: #06392a;
+  --hero-bg-2: #0a4d38;
+  --hero-text: #f2fbf5;
+  --hero-dim: #a7c9b8;
+  --lime: #a3e635;
+  --lime-strong: #65a30d;
+  --tiktok: #111111;
+  --instagram: #c13584;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b120e;
+    --surface: #131c16;
+    --surface-2: #1a261e;
+    --text: #e8f2ec;
+    --dim: #8fa89a;
+    --border: #223028;
+    --accent: #10b981;
+    --accent-strong: #34d399;
+    --on-accent: #04150d;
+    --amber: #f5b544;
+    --amber-bg: #2e2410;
+    --red: #f87171;
+    --red-bg: #2e1414;
+    --green-bg: #0d2b1e;
+    --hero-bg: #052e21;
+    --hero-bg-2: #083d2c;
+    --hero-text: #f2fbf5;
+    --hero-dim: #9dbfab;
+    --lime: #bef264;
+    --lime-strong: #a3e635;
+    --tiktok: #f5f5f5;
+    --instagram: #f472b6;
+  }
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+  /* Phone tap targets: at least 36px tall. */
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

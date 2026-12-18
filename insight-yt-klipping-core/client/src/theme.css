@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f4f4f7;
+  --surface: #ffffff;
+  --surface-alt: #ececf1;
+  --text: #131318;
+  --dim: #5d5d6b;
+  --border: #e1e1e9;
+  --accent: #e60023;
+  --accent-soft: #ffe3e9;
+  --on-accent: #ffffff;
+  --gold: #9a6a00;
+  --gold-bg: #fdf0c4;
+  --up: #15803d;
+  --up-bg: #dcf5e3;
+  --down: #dc2626;
+  --down-bg: #ffe1e1;
+  --violet: #6d28d9;
+  --violet-bg: #ece2fd;
+  --blue: #1d4ed8;
+  --blue-bg: #dbeafe;
+  --teal: #0f766e;
+  --teal-bg: #ccfbf1;
+  --hero-a: #17171f;
+  --hero-b: #4a0410;
+  --hero-text: #ffffff;
+  --hero-dim: #ffb3c0;
+  --radius: 16px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0a0a0e;
+    --surface: #15151c;
+    --surface-alt: #1e1e28;
+    --text: #f4f4f6;
+    --dim: #a2a2b0;
+    --border: #262632;
+    --accent: #ff2e4d;
+    --accent-soft: #3a0d16;
+    --on-accent: #ffffff;
+    --gold: #ffd21f;
+    --gold-bg: #2e2608;
+    --up: #4ade80;
+    --up-bg: #0d2b18;
+    --down: #f87171;
+    --down-bg: #331114;
+    --violet: #c4b5fd;
+    --violet-bg: #241640;
+    --blue: #93c5fd;
+    --blue-bg: #12294d;
+    --teal: #5eead4;
+    --teal-bg: #0a2e2a;
+    --hero-a: #1c1c26;
+    --hero-b: #57060f;
+    --hero-text: #ffffff;
+    --hero-dim: #ffb3c0;
+  }
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Phone tap targets: at least 36px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

@@ -1,0 +1,1 @@
+ALTER TABLE channel_snapshots ADD COLUMN partial INTEGER NOT NULL DEFAULT 0;

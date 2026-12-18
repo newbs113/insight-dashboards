@@ -1,0 +1,8 @@
+{
+  "description": "A monitoring dashboard for the Top 5 Core YouTube Shorts clipping channel: views, likes, subscribers and per-video insights.",
+  "entry": "client/dist/index.html",
+  "name": "Insight YT Klipping Core",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-yt-klipping-core"
+}

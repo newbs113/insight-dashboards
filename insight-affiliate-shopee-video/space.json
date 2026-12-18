@@ -1,0 +1,8 @@
+{
+  "description": "A monitoring dashboard for Shopee Video affiliate content performance: video views, clicks, orders and commission tracking.",
+  "entry": "client/dist/index.html",
+  "name": "Insight Affiliate Shopee Video",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-affiliate-shopee-video"
+}

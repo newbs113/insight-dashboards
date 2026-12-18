@@ -1,0 +1,8 @@
+{
+  "description": "A monitoring dashboard for Shopee affiliate content performance on the Instagram account @zerrko___: reel views, likes, comments, shares and story insights.",
+  "entry": "client/dist/index.html",
+  "name": "Insight Affiliate Instagram",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-affiliate-instagram"
+}

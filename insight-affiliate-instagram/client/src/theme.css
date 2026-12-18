@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-sans: "Sora", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #fdf4f7;
+  --surface: #ffffff;
+  --surface-alt: #f9e8ef;
+  --text: #22101c;
+  --dim: #7d6472;
+  --border: #f0d7e2;
+  --accent: #d81b60;
+  --accent-2: #f59e0b;
+  --accent-3: #7c3aed;
+  --good: #0e7c6b;
+  --bad: #b3261e;
+  --on-accent: #ffffff;
+  --radius: 16px;
+  --hero-grad: linear-gradient(135deg, #7c3aed 0%, #d81b60 52%, #f97316 100%);
+  --hero-text: #ffffff;
+  --hero-dim: rgba(255, 255, 255, 0.85);
+  --hero-chip: rgba(255, 255, 255, 0.2);
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #150a12;
+    --surface: #23131e;
+    --surface-alt: #2e1a28;
+    --text: #fbeef5;
+    --dim: #c2a3b4;
+    --border: #402636;
+    --accent: #f472b6;
+    --accent-2: #fbbf24;
+    --accent-3: #a78bfa;
+    --good: #4db6a4;
+    --bad: #ef9a9a;
+    --on-accent: #2a0a18;
+    --hero-grad: linear-gradient(135deg, #5b21b6 0%, #be185d 52%, #ea580c 100%);
+  }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+  body { font-family: var(--font-sans); }
+}

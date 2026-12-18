@@ -1,0 +1,8 @@
+{
+  "description": "A monitoring dashboard for Facebook Reels GTA 6 clip performance: views, reactions, comments, shares and earnings insights.",
+  "entry": "client/dist/index.html",
+  "name": "Insight Facebook",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-facebook"
+}

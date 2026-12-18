@@ -1,0 +1,8 @@
+{
+  "description": "A monitoring dashboard for Wefluence paid clipping campaigns: submission status, verified views, earnings and withdrawal threshold progress.",
+  "entry": "client/dist/index.html",
+  "name": "Insight Wefluence",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-wefluence"
+}

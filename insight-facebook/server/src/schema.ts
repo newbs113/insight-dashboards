@@ -1,0 +1,42 @@
+import { integer, real, sqliteTable, text } from "drizzle-orm/sqlite-core";
+
+export const snapshots = sqliteTable("snapshots", {
+  id: integer("id").primaryKey({ autoIncrement: true }),
+  capturedAt: integer("captured_at", { mode: "timestamp_ms" }).notNull(),
+  accountName: text("account_name").notNull(),
+  consentStatus: text("consent_status", { enum: ["ok", "consent_required", "partial"] }).notNull(),
+  followerCount: integer("follower_count"),
+  views28d: integer("views_28d"),
+  views7d: integer("views_7d"),
+  uniqueViewers28d: integer("unique_viewers_28d"),
+  engagement28d: integer("engagement_28d"),
+  profileVisits28d: integer("profile_visits_28d"),
+  newFollowers28d: integer("new_followers_28d"),
+  unfollowers28d: integer("unfollowers_28d"),
+  netFollowers28d: integer("net_followers_28d"),
+  publishedContent28d: integer("published_content_28d"),
+  oneMinuteViews28d: integer("one_minute_views_28d"),
+  earningsText: text("earnings_text"),
+  totalReactions: integer("total_reactions"),
+  totalComments: integer("total_comments"),
+  totalShares: integer("total_shares"),
+  reelsTracked: integer("reels_tracked"),
+  note: text("note"),
+});
+
+export const reels = sqliteTable("reels", {
+  postId: text("post_id").primaryKey(),
+  title: text("title").notNull(),
+  url: text("url").notNull(),
+  publishedAt: integer("published_at", { mode: "timestamp_ms" }).notNull(),
+  views: integer("views"),
+  uniqueViewers: integer("unique_viewers"),
+  engagements: integer("engagements"),
+  reactions: integer("reactions"),
+  comments: integer("comments"),
+  shares: integer("shares"),
+  saves: integer("saves"),
+  netFollows: integer("net_follows"),
+  avgWatchSeconds: real("avg_watch_seconds"),
+  updatedAt: integer("updated_at", { mode: "timestamp_ms" }).notNull(),
+});
