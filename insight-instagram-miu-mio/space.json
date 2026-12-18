@@ -1,0 +1,13 @@
+{
+  "description": "Monitoring dashboard for Joe's Instagram account @stulimcats___ (MiuxMio), home of the original Miu and Mio cat story serial: followers, reel views, likes, comments, shares and per-post performance.",
+  "entry": "client/dist/index.html",
+  "name": "Insight Instagram Miu & Mio",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "insight-instagram-miu-mio",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}

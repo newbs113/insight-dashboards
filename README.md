@@ -1,6 +1,6 @@
 # Insight Dashboards
 
-Source enam dashboard Insight monitoring (YT Animasi, YT Klipping Core, Facebook, Instagram Affiliate, Shopee Video, Wefluence). Database dan data metrik tidak disertakan.
+Source tujuh dashboard Insight monitoring (YT Animasi, YT Klipping Core, Facebook, Instagram Affiliate, Shopee Video, TikTok, Instagram Miu & Mio). Dashboard Wefluence sudah dihapus 2026-12-18. Database dan data metrik tidak disertakan.
 
 ## Snapshot source code (2026-12-18)
 

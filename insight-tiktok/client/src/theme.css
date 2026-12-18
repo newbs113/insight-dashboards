@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-display: "Baloo 2", "Nunito", system-ui, sans-serif;
+  --font-body: "Nunito", system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #fff3f7;
+  --surface: #ffffff;
+  --surface-soft: #ffeef4;
+  --text: #22141c;
+  --dim: #8a6b7a;
+  --border: #ffd9e6;
+  --accent: #fe2c55;
+  --on-accent: #ffffff;
+  --cyan: #12c9c0;
+  --cyan-soft: #dcfbfa;
+  --pink-soft: #ffe3ec;
+  --amber: #ffb020;
+  --amber-soft: #fff1d6;
+  --violet: #8b5cf6;
+  --violet-soft: #ede7ff;
+  --ink: #121212;
+  --radius: 20px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-soft);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #171016;
+    --surface: #251a21;
+    --surface-soft: #2e2029;
+    --text: #fff3f7;
+    --dim: #c4a3b2;
+    --border: #45303d;
+    --accent: #fe2c55;
+    --on-accent: #ffffff;
+    --cyan: #25f4ee;
+    --cyan-soft: #123a3a;
+    --pink-soft: #40222f;
+    --amber: #ffb020;
+    --amber-soft: #3d2f12;
+    --violet: #b79bff;
+    --violet-soft: #2f2547;
+    --ink: #fff3f7;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0) rotate(var(--tilt, 0deg)); }
+  50% { transform: translateY(-5px) rotate(var(--tilt, 0deg)); }
+}
+
+.bob {
+  animation: bob 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bob { animation: none; }
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2.25rem;
+  }
+}

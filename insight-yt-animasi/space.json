@@ -1,7 +1,7 @@
 {
   "description": "A monitoring dashboard for the animalo YouTube channel's animated kids Shorts performance: views, retention, subscribers and per-video insights.",
   "entry": "client/dist/index.html",
-  "name": "Insight YT Animasi",
+  "name": "Insight YT Animalo",
   "platformVersion": 33,
   "runtime": "typescript",
   "slug": "insight-yt-animasi"
